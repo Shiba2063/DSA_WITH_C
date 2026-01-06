@@ -1,0 +1,15 @@
+# Compiled executables
+*.exe
+*.out
+
+# Object files and intermediate compilation files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+
+# Precompiled headers
+*.gch
+*.pch
