@@ -48,6 +48,7 @@ int main() {
     enqueue(&q,10);
     enqueue(&q,20);
     enqueue(&q,30);
+    enqueue(&q,40);
     printf("Front:%d\n",getFront(&q));
     dequeue(&q);
     printf("Front:%d\n",getFront(&q));
